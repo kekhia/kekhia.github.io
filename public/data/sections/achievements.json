@@ -1,0 +1,145 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleThread",
+            "locales": {
+                "en": {"title": "Awards"},
+                "fr": {"title": "Prix"}
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {"year": 2018, "month": 8},
+                    "fallbackFaIcon": "fa-solid fa-university",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Meilleur Projet de Fin d'Études",
+                            "description": "Travail exceptionnel sur le projet de fin d'études; reconnu pour l'innovation et l'impact.",
+                            "institution": "Harvard University"
+                        }
+                    },
+                    "links": []
+                },
+
+                {
+                    "id": 2,
+                    "dateStart": {"year": 2019, "month": 9},
+                    "fallbackFaIcon": "fa-solid fa-university",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "2e Place - Hackathon UX des Anciens",
+                            "description": "Obtenu la 2e place au hackathon UX des anciens de Harvard; démontré la résolution créative de problèmes.",
+                            "institution": "Université Harvard"
+                        }
+                    },
+                    "links": [
+                        {"href": "https://harvard.com", "stringKey": "view_more_info"}
+                    ]
+                },
+
+                {
+                    "id": 3,
+                    "dateStart": {"year": 2020, "month": 11},
+                    "fallbackFaIcon": "fa-solid fa-house-laptop",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "1ère Place - Adobe Creative Jam",
+                            "description": "Obtenu la 1ère place à Adobe Creative Jam; mis en avant l'excellence en design et la collaboration.",
+                            "institution": "Adobe Inc."
+                        }
+                    },
+                    "links": []
+                },
+
+                {
+                    "id": 4,
+                    "dateStart": {"year": 2023, "month": 3},
+                    "fallbackFaIcon": "fa-solid fa-newspaper",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Mention d'Article - Contribution UX",
+                            "description": "Mis en avant dans Forbes pour d'excellentes contributions UX ; designs et idées impactantes.",
+                            "institution": "Forbes"
+                        }
+                    },
+                    "links": [
+                        {"href": "https://forbes.com", "stringKey": "view_more_info"}
+                    ]
+                }
+            ]
+        },
+
+        {
+            "id": 2,
+            "component": "ArticleThread",
+            "locales": {
+                "fr": {"title": "Certifications"}
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {"year": 2018, "month": 8},
+                    "fallbackFaIcon": "fa-brands fa-google",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Certification Google UX Design",
+                            "description": "Certifié par Google en conception UX ; a démontré une expertise en design centré sur l'utilisateur.",
+                            "institution": "Google"
+                        }
+                    },
+                    "links": [
+                        {"href": "https://google.com", "stringKey": "view_certification"}
+                    ]
+                },
+
+                {
+                    "id": 2,
+                    "dateStart": {"year": 2019, "month": 4},
+                    "fallbackFaIcon": "fa-solid fa-house-laptop",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Nanodiplôme UI/UX",
+                            "description": "A suivi le nanodiplôme complet en UI/UX sur Udemy ; a acquis des compétences pratiques.",
+                            "institution": "Udacity"
+                        }
+                    },
+                    "links": [
+                        {"href": "https://udemy.com", "stringKey": "view_certification"}
+                    ]
+                },
+
+                {
+                    "id": 3,
+                    "dateStart": {"year": 2023, "month": 6},
+                    "fallbackFaIcon": "fa-brands fa-google",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Certification Material Design",
+                            "description": "A obtenu la certification Material Design ; a démontré sa maîtrise des principes de design modernes.",
+                            "institution": "Google"
+                        }
+                    },
+                    "links": [
+                        {"href": "https://google.com", "stringKey": "view_certification"}
+                    ]
+                }
+            ]
+        }
+    ]
+}

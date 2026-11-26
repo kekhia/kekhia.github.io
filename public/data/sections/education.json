@@ -1,0 +1,71 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleTimeline",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {"year": 1996, "month": 9},
+                    "dateEnd": {"year": 1998, "month": 5},
+                    "img": "images/places/polytech_nice_sophia_logo.jpeg",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "DEA (Diplôme d'Études Approfondies) en Informatique",
+                            "description": "Formation de niveau Bac+5 (équivalent Master 2 Recherche) orientée vers la recherche et la conception de systèmes informatiques.",
+                            "list": {
+                                "title": "Mes principales responsabilités :",
+                                "items": [
+                                    "<strong>Contenu de la formation :</strong> algorithmique avancée, bases de données, génie logiciel, intelligence artificielle, réseaux, systèmes d'information.",
+                                    "<strong>Projet de recherche :</strong> réalisation d'un projet de recherche en binôme sur une problématique liée à la gestion de données ou aux systèmes d'information, avec rédaction d'un mémoire et soutenance.",
+                                    "<strong>Compétences acquises :</strong> modélisation de systèmes d'information, conception d'algorithmes, analyse de données, rédaction scientifique, présentation de travaux.",
+                                    "<strong>Poursuite d'études :</strong> ce DEA m'a permis d'intégrer une thèse de doctorat en informatique à l'Université de Versailles Saint-Quentin-en-Yvelines / Supélec (1999-2003)."
+                                ]
+                            },
+                            "province": "Côté d'Azure",
+                            "country": "France",
+                            "institution": "Polytech Nice Sophia (ESSI)",
+                            "tags": []
+                        }
+                    }
+                },                
+                {
+                    "id": 2,
+                    "dateStart": {"year": 1999, "month": 8},
+                    "dateEnd": {"year": 2003, "month": 8},
+                    "img": "images/places/universit_de_versailles.jpeg",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Docteur en Informatique",
+                            "description": "<strong>Thèse :</strong> Propositions pour un système de gestion d'objets et de ressources pédagogiques.",
+                            "list": {
+                                "title": "Mes principales responsabilités :",
+                                "items": [
+                                    "<strong>Contexte de recherche :</strong> Ingénierie des systèmes d'information pédagogiques, avec pour objectif la conception d'un système permettant de gérer, indexer et partager des objets pédagogiques (cours, exercices, évaluations) et des ressources associées.",
+                                    "<strong>Méthodologie :</strong> Analyse des besoins, modélisation des données (ontologies, métadonnées), conception d'architecture logicielle, prototypage et évaluation.",
+                                    "<strong>Contributions :</strong> Proposition d'un modèle de gestion de ressources pédagogiques, définition de métadonnées pour l'indexation, conception d'un prototype fonctionnel et évaluation du système.",
+                                    "<strong>Résultats :</strong> Le système proposé permet une meilleure organisation, recherche et réutilisation des ressources pédagogiques, facilitant ainsi la conception de parcours de formation personnalisés.",
+                                    "<strong>Compétences acquises :</strong> Modélisation de systèmes d'information, ingénierie des connaissances, gestion de projet de recherche, rédaction scientifique, présentation de travaux.",
+                                    "<strong>Valorisation :</strong> Publications dans des conférences et revues scientifiques, présentations lors de séminaires."
+                                ]
+                            },
+                            "province": " Ile de France ",
+                            "country": "France",
+                            "institution": "Université de Versailles Saint-Quentin-en-Yvelines / Supélec (Gif-sur-Yvette)",
+                            "tags": []
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

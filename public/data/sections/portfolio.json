@@ -1,0 +1,232 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticlePortfolio",
+            "locales": {
+                "fr": {
+                    "title": null,
+                    "category_all": "Tous",
+                    "category_productivity": "Productivité",
+                    "category_social": "Social",
+                    "category_utilities": "Utilitaires"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "images/portfolio/project-logo-3.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "productivity",
+                    "locales": {
+                        "fr": {
+                            "description": "<b>BrainPulse</b> est votre application ultime de productivité, vous aidant à gérer les tâches, organiser votre emploi du temps et améliorer votre concentration. Avec son interface élégante et moderne, BrainPulse propose des fonctionnalités telles que des listes de tâches, des rappels, un suivi des objectifs et des mesures de productivité personnalisables. Que vous soyez étudiant, professionnel ou toute personne cherchant à optimiser son temps et son efficacité, BrainPulse est votre application incontournable pour en faire plus tout en maintenant un équilibre entre travail et vie personnelle.",
+                            "tags": ["application", "productivité", "tâches", "concentration"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
+                    ]
+                },
+                {
+                    "id": 2,
+                    "img": "images/portfolio/project-logo-6.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "productivity",
+                    "locales": {
+                        "fr": {
+                            "description": "<b>Stackers</b> est votre application tout-en-un pour l'organisation et la prise de notes, conçue pour simplifier votre vie numérique. Grâce à son intégration transparente de la gestion des tâches, de l'organisation des notes et du stockage cloud, Stackers vous aide à rester organisé et productif. Créez des listes de tâches, notez vos idées et synchronisez vos notes sur tous vos appareils en toute simplicité. Que vous soyez étudiant, professionnel ou toute personne recherchant un espace de travail numérique sans encombrement, Stackers est là pour élever votre niveau d'organisation.",
+                            "tags": ["application", "organisation", "notes", "productivité"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
+                    ]
+                },
+                {
+                    "id": 3,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-crow",
+                    "fallbackFaIconColor": "#7c4d91",
+                    "category": "productivity",
+                    "locales": {
+                        "fr": {
+                            "description": "Découvrez et documentez le monde des oiseaux avec <b>Bird Tracker</b> ! Que vous soyez un ornithologue chevronné ou un débutant, cette application vous aide à identifier les espèces, enregistrer vos observations et suivre les migrations. Profitez de la reconnaissance IA, des cartes interactives et des fiches détaillées pour enrichir votre expérience. Rapprochez-vous de la nature avec <b>Bird Tracker</b> !",
+                            "tags": ["ornithologie", "nature", "faune", "suivi", "plein air"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"},
+                        {"faIcon": "fa-brands fa-windows", "href": "https://apps.microsoft.com/home", "stringKey": "view_on_windows_store"}
+                    ]
+                },
+                {
+                    "id": 4,
+                    "img": "images/portfolio/project-logo-2.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "utilities",
+                    "locales": {
+                        "fr": {
+                            "description": "<b>Snappy</b> est votre application ultime de photographie, vous permettant de capturer et d'éditer des images époustouflantes sans effort. Avec son interface intuitive, Snappy propose une large gamme d'outils puissants et de filtres pour améliorer vos photos et stimuler votre créativité. Que vous soyez un photographe professionnel ou simplement un amateur, Snappy offre des fonctionnalités telles que les commandes manuelles, les options d'édition avancées et les améliorations alimentées par l'IA pour pousser votre photographie à un niveau supérieur.",
+                            "tags": ["application", "photographie"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
+                    ]
+                },
+                {
+                    "id": 5,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-hippo",
+                    "fallbackFaIconColor": "#1c875b",
+                    "category": "productivity",
+                    "locales": {
+                        "fr": {
+                            "description": "Découvrez <b>Hippo</b>, le compagnon d’apprentissage idéal pour les enfants ! Pensé pour rendre l’éducation amusante et interactive, <b>Hippo</b> propose des activités engageantes, des jeux colorés et des défis stimulants pour aider les enfants à développer des compétences essentielles. Qu’il s’agisse de mathématiques, de lecture ou de logique, cette application garde les jeunes esprits curieux et motivés. Rejoignez l’aventure et regardez votre enfant grandir avec <b>Hippo</b> !",
+                            "tags": ["enfants", "apprentissage", "éducation", "amusement", "interactif"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"},
+                        {"faIcon": "fa-brands fa-windows", "href": "https://apps.microsoft.com/home", "stringKey": "view_on_windows_store"}
+                    ]
+                },
+                {
+                    "id": 6,
+                    "img": "images/portfolio/project-logo-5.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "utilities",
+                    "locales": {
+                        "fr": {
+                            "description": "Indulgez-vous dans le monde des desserts délectables avec <b>Sweet Scoops</b> ! Cette application est le paradis des amateurs de desserts, offrant une large gamme de recettes alléchantes, d'instructions étape par étape et de vidéos pour créer vos douceurs préférées. Des glaces crémeuses aux pâtisseries irrésistibles, <b>Sweet Scoops</b> vous couvre pour toutes vos envies de dessert. Libérez le chef pâtissier qui sommeille en vous et offrez-vous une délicieuse expérience de dessert.",
+                            "tags": ["application", "nourriture", "desserts", "recettes"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
+                    ]
+                },
+                {
+                    "id": 7,
+                    "img": "images/portfolio/project-logo-9.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "social",
+                    "locales": {
+                        "fr": {
+                            "description": "Plongez dans le monde électrisant de la musique rock avec <b>RockVerse</b> ! Cette application est un paradis pour les amateurs de rock, offrant une vaste collection de pistes rock classiques et modernes, des listes de lecture sélectionnées et du contenu en coulisses. Que vous soyez un fan inconditionnel ou que vous découvriez simplement le genre, <b>RockVerse</b> vous rapproche du cœur et de l'âme du rock 'n' roll. Montez le volume et laissez l'esprit du rock 'n' roll s'exprimer !",
+                            "tags": ["application", "musique", "rock", "divertissement"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"},
+                        {"faIcon": "fa-brands fa-windows", "href": "https://apps.microsoft.com/home", "stringKey": "view_on_windows_store"}
+                    ]
+                },
+                {
+                    "id": 8,
+                    "img": "images/portfolio/project-logo-4.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "utilities",
+                    "locales": {
+                        "fr": {
+                            "description": "Suivez le football en direct avec <b>LiveScore Pro</b> ! Recevez les scores en temps réel, les mises à jour des buts et les résultats des plus grandes compétitions. Ne manquez aucun moment fort !",
+                            "tags": ["football", "scores", "sport", "résultats", "buts"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
+                    ]
+                },
+                {
+                    "id": 9,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-paper-plane",
+                    "fallbackFaIconColor": "#4a7ba1",
+                    "category": "social",
+                    "locales": {
+                        "fr": {
+                            "description": "Restez connecté en toute simplicité avec <b>Paper Plane</b>, l'application de messagerie rapide et sécurisée conçue pour une communication fluide. Envoyez des messages, partagez des photos et passez des appels vocaux ou vidéo en toute simplicité. Grâce au chiffrement de bout en bout et à une interface élégante et intuitive, <b>Paper Plane</b> assure la confidentialité et l’instantanéité de vos conversations. Que ce soit avec vos amis, votre famille ou vos collègues, découvrez une nouvelle façon de communiquer !",
+                            "tags": ["messagerie", "chat", "communication", "sécurisé", "social"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"},
+                        {"faIcon": "fa-brands fa-windows", "href": "https://apps.microsoft.com/home", "stringKey": "view_on_windows_store"}
+                    ]
+                },
+                {
+                    "id": 10,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-crown",
+                    "fallbackFaIconColor": "#c5cc8f",
+                    "category": "productivity",
+                    "locales": {
+                        "fr": {
+                            "description": "Maîtrisez le jeu des rois avec <b>Chess Academy</b> ! Que vous soyez débutant ou joueur confirmé, cette application propose des leçons interactives, des énigmes assistées par IA et des défis stratégiques pour affiner vos compétences. Apprenez auprès de grands maîtres, pratiquez des tactiques et améliorez votre jeu grâce à des retours personnalisés. Devenez un maître des échecs avec <b>Chess Academy</b> !",
+                            "tags": ["échecs", "stratégie", "apprentissage", "entraînement", "éducation"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"},
+                        {"faIcon": "fa-brands fa-windows", "href": "https://apps.microsoft.com/home", "stringKey": "view_on_windows_store"}
+                    ]
+                },
+                {
+                    "id": 11,
+                    "img": "images/portfolio/project-logo-1.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "utilities",
+                    "locales": {
+                        "fr": {
+                            "description": "<b>SmartCash</b> est votre compagnon intelligent pour les finances personnelles, vous permettant de prendre le contrôle de votre argent sans effort. Avec son interface conviviale, SmartCash offre un suivi en temps réel de vos dépenses et de vos revenus, vous permettant d'identifier les habitudes de dépenses et de prendre des décisions financières éclairées. Restez maître de votre budget, car SmartCash propose des recommandations personnalisées pour économiser de l'argent et atteindre vos objectifs financiers sans compromettre votre style de vie.",
+                            "tags": ["application", "finance", "argent"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
+                    ]
+                },
+                {
+                    "id": 12,
+                    "img": "images/portfolio/project-logo-7.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "productivity",
+                    "locales": {
+                        "fr": {
+                            "description": "<b>MailM8</b> est votre compagnon de messagerie intelligent, révolutionnant la manière dont vous gérez et interagissez avec votre boîte de réception. Avec des fonctionnalités avancées alimentées par l'IA, <b>MailM8</b> vous aide à désencombrer votre boîte de réception, à prioriser les messages importants et à composer des réponses intelligentes en un clin d'œil. Dites adieu à la surcharge de courrier électronique et bonjour à une expérience de communication plus efficace et organisée avec <b>MailM8</b>.",
+                            "tags": ["application", "courrier électronique", "communication", "productivité"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
+                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
+                    ]
+                }
+            ]
+        }
+    ]
+}

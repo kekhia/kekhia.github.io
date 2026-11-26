@@ -1,0 +1,35 @@
+{
+    "locales": {
+        "fr": {
+            "about": "À propos",
+            "address": "Adresse",
+            "adjusting_viewport": "Ajustement de l'affichage...",
+            "changing_language": "Modification de la langue...",
+            "copied": "Copié",
+            "download_resume": "Télécharger le CV",
+            "experience_year_count_less_than_one": "<b>≈ 1</b> an d'expérience",
+            "experience_year_count_plural": "<b>{x}</b> ans d'expérience",
+            "experience_year_count_singular": "<b>{x}</b> an d'expérience",
+            "email": "E-mail",
+            "error_fill_all_fields": "Veuillez remplir tous les champs.",
+            "error_invalid_email": "Veuillez saisir une adresse e-mail valide.",
+            "error_sending_message": "Une erreur est survenue lors de l'envoi du message.",
+            "message": "Message",
+            "name": "Nom",
+            "now": "Aujourd’hui",
+            "phone": "Téléphone",
+            "send_message": "Envoyer",
+            "send_another_message": "Envoyer un autre message",
+            "sending_message": "Envoi du message...",
+            "subject": "Sujet",
+            "tags": "Tags",
+            "where_to_find": "Où le Trouver",
+            "where_to_find_description": "{project} est disponible sur les plateformes et services suivants:",
+            "view_certification": "Voir la certification",
+            "view_more_info": "Voir plus d'informations",
+            "view_on_app_store": "App Store",
+            "view_on_google_play": "Google Play",
+            "view_on_windows_store": "Windows Store"
+        }
+    }
+}

@@ -1,0 +1,220 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleSkills",
+            "locales": {
+                "fr": {"title": null}
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "max_items_per_line": 2,
+                "transparent_item_icon_background": false,
+                "small_icons": true,
+                "chart": "pie"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-users",
+                    "fallbackFaIconColor": "#FF6384",
+                    "percentage": 15,
+                    "locales": {
+                        "fr": {
+                            "title": "Famille",
+                            "description": "Temps passé avec mes proches et les personnes qui me sont chères.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-tasks",
+                    "fallbackFaIconColor": "#36A2EB",
+                    "percentage": 29,
+                    "locales": {
+                        "fr": {
+                            "title": "Mes Projets",
+                            "description": "Donner vie à mes idées et concrétiser mes projets personnels.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-couch",
+                    "fallbackFaIconColor": "#FFCD56",
+                    "percentage": 11,
+                    "locales": {
+                        "fr": {
+                            "title": "Détente",
+                            "description": "Prendre du temps pour moi, déconnecter et profiter des petits plaisirs de la vie.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-book",
+                    "fallbackFaIconColor": "#C5B0FF",
+                    "percentage": 9,
+                    "locales": {
+                        "fr": {
+                            "title": "Études",
+                            "description": "Cultiver ma curiosité et poursuivre un apprentissage continu.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-dumbbell",
+                    "fallbackFaIconColor": "#8EE3C5",
+                    "percentage": 17,
+                    "locales": {
+                        "fr": {
+                            "title": "Exercice",
+                            "description": "Entretenir ma forme physique et consacrer du temps à mon bien-être.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-heart-pulse",
+                    "fallbackFaIconColor": "#EEB79A",
+                    "percentage": 19,
+                    "locales": {
+                        "fr": {
+                            "title": "Santé",
+                            "description": "Prendre soin de ma santé, adopter de bonnes habitudes de vie et préserver mon équilibre physique et mental.",
+                            "level": null
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "component": "ArticleSkills",
+            "locales": {
+                "fr": {
+                    "title": "Intérêts annexes"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "max_items_per_line": 1,
+                "transparent_item_icon_background": false,
+                "small_icons": true,
+                "chart": null
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-server",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Développement Backend",
+                            "description": "Passionné par la conception et le développement de la logique métier des applications. Intérêt particulier pour la création d'architectures robustes, performantes, évolutives et maintenables.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-symfony",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "PHP & Symfony",
+                            "description": "Exploration approfondie de l'écosystème PHP et du framework Symfony. Intérêt pour les bonnes pratiques de développement, les composants Symfony, les services, l'injection de dépendances et les architectures applicatives modernes.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-sitemap",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Architecture Logicielle & Clean Code",
+                            "description": "Intérêt pour les principes SOLID, les design patterns, l'architecture hexagonale et le Domain-Driven Design (DDD). Recherche permanente de solutions permettant d'améliorer la qualité, la lisibilité et la maintenabilité du code.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-plug",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "API & Intégration de Service",
+                            "description": "Conception d'API RESTful et exploration des mécanismes d'intégration entre systèmes. Intérêt pour la gestion des échanges de données, l'authentification, la sécurisation des endpoints et l'interopérabilité des applications.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-database",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Bases de Données & Optimisation",
+                            "description": "Exploration de la modélisation des données, de SQL et des systèmes de gestion de bases de données. Intérêt pour l'optimisation des requêtes, les performances et la gestion efficace des données avec Doctrine ORM.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-lightbulb",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Veille Technologique & Innovation",
+                            "description": "Découverte continue de nouvelles technologies, frameworks et outils de développement. Intérêt pour l'évolution de l'écosystème PHP, les pratiques DevOps et les méthodes permettant d'améliorer la productivité et la qualité logicielle.",
+                            "level": null
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

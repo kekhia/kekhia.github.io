@@ -1,0 +1,26 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleProfile",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "contact_list_ids": ["address", "email", "phone"],
+                "contact_circles_ids": ["linkedin", "github", "firebase", "download_resume"]
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "locales": {
+                        "fr": {
+                            "title": "Ingénieur d'études et développement",
+                            "description": "Fort de plus de 20 ans d'expérience en développement back-end, je souhaite aujourd'hui mettre mon expertise Symfony / PHP au service d'un produit ambitieux. Mon approche est centrée sur la qualité logicielle, la performance et la robustesse des applications, avec un souci constant de lisibilité et de maintenabilité du code.<br/><br/>Je suis convaincu qu'un bon ingénieur back-end sait :<br/></br><ul><li>Concevoir des architectures fiables et évolutives</li><li>Développer des API performantes et bien documentées</li><li>Mettre en place et maintenir des pipelines CI/CD et des tests automatisés</li><li>Collaborer efficacement avec les équipes front-end, produit et design</li></ul><br/>Je recherche une équipe où l'exigence technique se combine avec le plaisir de construire, dans un cadre collaboratif et tourné vers l'amélioration continue."
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

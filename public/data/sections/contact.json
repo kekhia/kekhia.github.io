@@ -1,0 +1,39 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleContactForm",
+            "locales": {
+                "fr": {
+                    "contact_thank_you": "*Merci* pour le contact !",
+                    "contact_thank_you_description": "Votre message a été reçu, et je vous contacterai bientôt. J'apprécie votre temps et j'ai hâte d'échanger avec vous !",
+                    "contact_thank_you_reply": "Notre réponse sera envoyée à votre adresse e-mail *{email}*."
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "contact_js_public_key": "tzObcsmOwHvPy6Rhp",
+                "contact_js_service_id": "service_4h8g7vb",
+                "contact_js_template_id": "template_react"
+            },
+            "items": null
+        },
+        {
+            "id": 2,
+            "component": "ArticleContactOptions",
+            "locales": {
+                "fr": {
+                    "title": "Ou...",
+                    "description": "Si vous préférez, vous pouvez me contacter grâce aux options suivantes:"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "contact_ids": ["linkedin"]
+            },
+            "items": null
+        }
+    ]
+}

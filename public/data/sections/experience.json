@@ -1,0 +1,313 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleTimeline",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {"year": 1999, "month": 11},
+                    "dateEnd": {"year": 2003, "month": 0},
+                    "img": "images/places/epf.jpeg",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Enseignant",
+                            "description": "Enseignement en informatique auprès d'étudiants de Licence et Master professionnels, avec encadrement de stagiaires et participation à des jurys de soutenance.",
+                            "list": {
+                                "title": " ",
+                                "items": [
+                                    "<strong>Enseignement :</strong> 85 heures par an de travaux pratiques en LISP, couvrant les fondamentaux de la programmation fonctionnelle, la manipulation de listes, la récursivité et les structures de données.",
+                                    "<strong>Conception pédagogique :</strong> élaboration des supports de TP, des exercices progressifs et des évaluations adaptées au niveau des étudiants.",
+                                    "<strong>Encadrement :</strong> accompagnement des étudiants lors des séances de TP, correction des exercices et suivi individuel.",
+                                    "<strong>Évaluation :</strong>  conception et correction des contrôles continus et des examens pratiques.",
+                                    "<strong>Compétences développées :</strong> programmation fonctionnelle, algorithmique, résolution de problèmes, logique."
+                                ]
+                            },
+                            "province": "Cachan - Ile de France",
+                            "country": "France",
+                            "institution": "EPF école d'ingénieurs",
+                            "tags": ["LISP", "Programmation fonctionnelle", "Algorithmique"],
+                            "workMode": "Présentiel"
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": {"year": 2003, "month": 11},
+                    "dateEnd": {"year": 2004, "month": 8},
+                    "img": "images/places/caen.jpeg",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Enseignant",
+                            "description": "Enseignement en informatique auprès d'étudiants de Licence et Master professionnels, avec encadrement de stagiaires et participation à des jurys de soutenance.",
+                            "list": {
+                                "title": " ",
+                                "items": [
+                                    "<strong>Enseignement :</strong> 192 heures de cours variés en informatique (langages de programmation, bases de données, bureautique, algorithmique).",
+                                    "<strong>Conception pédagogique :</strong> élaboration des supports de cours, des exercices pratiques et des évaluations.",
+                                    "<strong>Encadrement de stagiaires :</strong> suivi individualisé des étudiants en stage, définition des objectifs, évaluation des livrables et rédaction des rapports de stage.",
+                                    "<strong>Participation aux jurys :</strong> membre du jury de soutenances des stages pour les étudiants de Licence et Master professionnels, évaluation des présentations et des mémoires.",
+                                    "<strong>Accompagnement :</strong> conseil et orientation des étudiants dans leurs projets professionnels et académiques."
+                                ]
+                            },
+                            "province": "Caen",
+                            "country": "France",
+                            "institution": "Université de Caen Normandie",
+                            "tags": ["Informatique générale", "langages de programmation", "bases de données", "bureautique"],
+                            "workMode": "Présentiel"
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": {"year": 2004, "month": 11},
+                    "dateEnd": {"year": 2005, "month": 8},
+                    "img": "images/places/pau.jpeg",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Enseignant",
+                            "description": "Enseignement en informatique auprès d'étudiants de premier cycle, avec conception et développement d'une application web pour l'évaluation des compétences.",
+                            "list": {
+                                "title": " ",
+                                "items": [
+                                    "<strong>Enseignement :</strong> 192 heures de cours variés en informatique (langages de programmation, bases de données, bureautique, algorithmique).",
+                                    "<strong>Conception pédagogique :</strong> élaboration des supports de cours, des exercices pratiques et des évaluations.",
+                                    "<strong>Encadrement :</strong> suivi des étudiants, correction des travaux et accompagnement individualisé.",
+                                    "<strong>Développement d'une application PHP/MySQL :</strong> création d'une application web pour l'auto-évaluation des étudiants de première année de la faculté de droit, afin de leur attribuer leur passeport informatique.",
+                                    "<strong>Fonctionnalités de l'application :</strong> gestion des questions, passage des tests, calcul des scores, génération des attestations de réussite et suivi des résultats."
+                                ]
+                            },
+                            "province": "France",
+                            "country": "Pau",
+                            "institution": "Université de Pau et des Pays de l'Adour",
+                            "tags": ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
+                            "workMode": "Présentiel"
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "dateStart": {"year": 2006, "month": 5},
+                    "dateEnd": {"year": 2008, "month": 2},
+                    "img": "images/places/freelance.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Ingénieur d'études et développement",
+                            "description": "Missions freelance pour deux clients distincts, couvrant le développement d'un site E-commerce et l'encadrement d'une équipe de développement back-end.",
+                            "list": {
+                                "title": " ",
+                                "items": [
+                                    "<strong>Mission 1 (9 mois) – Développement d'un site E-commerce en LAMP :</strong> conception et développement complet d'une plateforme de vente en ligne (catalogue produits, panier, gestion des commandes, paiement, back-office).",
+                                    "<strong>Stack technique :</strong> Linux, Apache, MySQL, PHP, HTML, CSS, JavaScript.",
+                                    "<strong>Mission 2 (1 an) – Encadrement d'une équipe de 4 développeurs : coordination de l'équipe, planification des tâches, revues de code et suivi des livraisons.",
+                                    "<strong>Base de données :</strong> conception, optimisation et gestion des données avec MySQL.",
+                                    "<strong>Stack technique :</strong> PHP, MySQL, HTML, CSS, JavaScript."
+                                ]
+                            },
+                            "province": "Paris",
+                            "country": "France",
+                            "institution": "Freelance",
+                            "tags": ["Linux", "Apache", "MySQL", "PHP", "HTML", "CSS", "JavaScript"],
+                            "workMode": "Présentiel"
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "dateStart": {"year": 2008, "month": 3},
+                    "dateEnd": {"year": 2016, "month": 5},
+                    "img": "images/places/virgin_mobile.jpeg",
+                    "fallbackFaIcon": "fa-brands fa-steam",
+                    "fallbackFaIconColor": "#222222",
+                    "locales": {
+                        "fr": {
+                            "title": "Ingénieur d'études et développement",
+                            "description": "Participation à l'ensemble des projets de développement web d'un opérateur télécom majeur, sur des applications critiques (CRM, e-boutique, selfcare, facturation, gestion des stocks).",
+                            "list": {
+                                "title": " ",
+                                "items": [
+                                    "<strong>Développement Back-End :</strong> conception et développement d'applications et de services en PHP/MySQL (CRM, Intranet, Extranet, API REST, Web Services SOAP).",
+                                    "<strong>Développement Front-End :</strong> réalisation d'interfaces utilisateur en HTML, CSS, JavaScript, jQuery et AJAX, avec intégration des maquettes et optimisation de l'expérience utilisateur.",
+                                    "<strong>Architecture logicielle :</strong> conception de l'architecture de plusieurs applications, notamment la gestion de coupons de recharge et l'anonymisation des données personnelles.",
+                                    "<strong>Fonctionnalités métier :</strong> développement de modules de gestion des commandes, stocks, seuils d'alerte, traçabilité, acquisitions, fidélisation, prospection, facturation, e-boutique, selfcare, suivi de consommation, provisionnement.",
+                                    "<strong>Intégrations :</strong> intégration des données dans Cegid et SAP, échanges avec des systèmes internes et partenaires via API REST et Web Services SOAP.",
+                                    "<strong>Migration Symfony :</strong> participation aux projets de migration des applications vers Symfony 2 puis Symfony 3 (formation Symfony 2 chez SensioLabs en 2014).",
+                                    "<strong>Qualité et déploiement :</strong> utilisation de Git pour le versionnement, Jenkins pour l'intégration continue et Capifony pour le déploiement des applications Symfony.",
+                                    "<strong>Méthodologies :</strong> cycle en cascade (3 premières années), cycle en V (1 an), puis Agile Scrum et Kanban."
+                                ]
+                            },
+                            "province": "Paris",
+                            "country": "France",
+                            "institution": "virginmobile.fr",
+                            "tags": ["PHP", "MySQL", "HTML", "CSS", "JavaScript", "jQuery", "AJAX", "JSON", "XML", "REST", "SOAP", "Symfony 2/3", "Git", "Jenkins", "Capifony", "Linux", "Windows Pro 7", "Méthodes Agiles (Scrum, Kanban)", "Cycle en V", "Cascade"],
+                            "workMode": "Télétravail Hybride 3/5"
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "dateStart": {"year": 2016, "month": 5},
+                    "dateEnd": {"year": 2018, "month": 3},
+                    "img": "images/places/sfr.jpeg",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Ingénieur d'études et développement",
+                            "description": "Développement de projets web variés pour un opérateur télécom majeur, dans un environnement technique riche et des méthodologies adaptées à chaque projet.",
+                            "list": {
+                                "title": " ",
+                                "items": [
+                                   "<strong>Développement Back-End :</strong> conception et développement d'applications et de services en PHP/MySQL (CRM, Intranet, Extranet, API REST, Web Services SOAP).",
+                                   "<strong>Développement Front-End :</strong> réalisation d'interfaces utilisateur en HTML, CSS, JavaScript, jQuery et AJAX, avec intégration des maquettes et optimisation de l'expérience utilisateur.",
+                                   "<strong>API et intégrations :</strong> conception et développement d'API REST et de Web Services SOAP pour l'échange de données entre systèmes internes et partenaires.","<strong>Méthodologies :</strong> travail en cycle en V, cascade et Agile (Scrum/Kanban) selon les projets, avec participation aux cérémonies (daily, sprint planning, revues).",
+                                   "<strong>Qualité et tests :</strong> mise en place de tests unitaires et fonctionnels, participation aux revues de code et à l'amélioration continue.",
+                                   "<strong>Collaboration :</strong> travail en équipe pluridisciplinaire (développeurs, chefs de projet, QA) et communication avec les parties prenantes." 
+                                ]
+                            },
+                            "province": "Paris",
+                            "country": "France",
+                            "institution": "sfr.fr",
+                            "tags": ["PHP", "MySQL", "HTML", "CSS", "JavaScript", "jQuery", "AJAX", "REST", "SOAP", "Git", "Jenkins", "Méthodes Agiles (Scrum, Kanban)", "Cycle en V", "Cascade"],
+                            "workMode": "Télétravail Hybride 3/5"
+                        }
+                    }
+                },
+                {
+                    "id": 7,
+                    "dateStart": {"year": 2018, "month": 11},
+                    "dateEnd": {"year": 2019, "month": 5},
+                    "img": "images/places/freelance.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Ingénieur d’études et développement",
+                            "description": "Migration d'un site E-commerce développé en PHP 5 vers PHP 7.2 pour améliorer les performances, la sécurité et la compatibilité avec les bibliothèques modernes.",
+                            "list": {
+                                "title": " ",
+                                "items": [
+                                    "<strong>Audit et analyse :</strong> analyse de l'existant, identification des incompatibilités (fonctions obsolètes, extensions dépréciées, dépendances obsolètes) et établissement d'un plan de migration.",
+                                    "R<strong>efactoring du code :</strong> adaptation du code pour PHP 7.2 (remplacement des fonctions obsolètes, correction des erreurs de typage, mise à jour des bibliothèques tierces).",
+                                    "<strong>Base de données :</strong> migration du schéma et des données MySQL, optimisation des requêtes pour PHP 7.2.",
+                                    "<strong>Tests et validation :</strong> mise en place de tests fonctionnels pour valider le comportement du site après migration, correction des régressions.",
+                                    "<strong>Déploiement :</strong> mise en production progressive avec rollback possible, surveillance des performances et des logs post-déploiement.",
+                                    "<strong>Résultats :</strong> amélioration des performances (temps de réponse réduit), compatibilité avec les versions récentes des bibliothèques, et meilleure sécurité (corrections des vulnérabilités de PHP 5)."
+                                ]
+                            },
+                            "province": "Paris",
+                            "country": "France",
+                            "institution": "Freelance",
+                            "tags": ["PHP 5", "PHP 7.2", "MySQL", "HTML", "CSS", "JavaScript", "jQuery", "Git", "Composer"],
+                            "workMode": "Full Télétravail"
+                        }
+                    }
+                },
+                {
+                    "id": 8,
+                    "dateStart": {"year": 2020, "month": 5},
+                    "dateEnd": {"year": 2021, "month": 7},
+                    "img": "images/places/open_class_rooms.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Administrateur infrastructure et cloud",
+                            "description": "Formation intensive de 14 mois (RNCP niveau 7) orientée infrastructure, cloud et sécurité. Réalisation de 9 projets pratiques couvrant l'ensemble du cycle de vie d'une infrastructure : conception, déploiement, sécurisation et supervision.",
+                            "list": {
+                                "title": "Projets réalisés :",
+                                "items": [
+                                    "<strong>Cloud AWS :</strong> conception d'une architecture multi-AZ (VPC, sous-réseaux publics/privés, EC2, RDS, S3, Auto Scaling, CloudWatch), automatisation via CloudFormation et connexion VPN Site-to-Site.",
+                                    "<strong>Sauvegarde et restauration :</strong> mise en place d'une solution incrémentielle avec Percona XtraBackup et scripts Shell pour MySQL et WordPress.",
+                                    "<strong>upervision :</strong> installation et configuration de Nagios (indicateurs mémoire, CPU, bases de données, logs via Rsyslog/RELP) avec alertes automatisées.",
+                                    "<strong>Automatisation :</strong> développement de scripts Python et d'un module Ansible pour la gestion en masse des comptes Active Directory (Windows Server 2016).",
+                                    "<strong>Sécurité :</strong> audit de sécurité sur serveur Linux Debian 10 avec Lynis, configuration de pare-feux et VPN.",
+                                    "<strong>Infrastructure réseau :</strong> conception et déploiement d'une infrastructure complète (VLAN, DHCP, DNS, NTP, proxy, LDAP, serveur de fichiers) pour une entreprise de 100 postes.",
+                                    "<strong>Obtention de 30 certifications</strong> techniques (AWS, Docker, Ansible, Git, Linux, Active Directory, ITIL, etc.)."
+                                ]
+                            },
+                            "province": "Paris",
+                            "country": "France",
+                            "institution": "OpenClassRooms",
+                            "tags": ["AWS (VPC, EC2, RDS, S3, CloudFormation, CloudWatch, Auto Scaling, VPN)", "Linux (Debian/RedHat)", "Windows Server 2016 (Active Directory)", "MySQL", "WordPress", "Percona XtraBackup", "Nagios", "Rsyslog/RELP", "Python", "Ansible", "Shell", "Docker", "Git", "Lynis", "VLAN", "DHCP", "DNS", "NTP", "LDAP", "Proxy", "Pare-feu", "ITIL"],
+                            "workMode": "Full Télétravail"
+                        }
+                    }
+                },
+                {
+                    "id": 9,
+                    "dateStart": {"year": 2022, "month": 1},
+                    "dateEnd": {"year": 2026, "month": 4},
+                    "img": "images/places/orange.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Ingénieur systèmes",
+                            "description": " ",
+                            "list": {
+                                "title": " ",
+                                "items": [
+                                    "Travaillé en tant qu'ingénieur système pendant 15 mois chez <strong>Orange</strong>, avec un accent particulier sur le sujet SSO (Single Sign-On).",
+                                    "Impliqué dans divers projets liés au SSO notamment la migration de l'automatisation des tâches réalisées avec Chef vers Ansible sur des systèmes Redhat et Windows Sever, afin de collaboré étroitement avec l'équipe de développement et les équipes opérationnelles pour concevoir, mettre en œuvre et tester les solutions de SSO en garantissant une expérience utilisateur fluide et sécurisée.",
+                                    "Participé activement aux phases de conception, de développement et de déploiement des projets SSO en assurant une intégration transparente avec les systèmes existants et en respectant les normes de sécurité et de conformité.",
+                                    "Fourni un support technique aux utilisateurs finaux et aux équipes internes en résolvant les problèmes liés au SSO et en proposant des solutions appropriées pour optimiser les flux de travail."
+                                ]
+                            },
+                            "province": "Caen",
+                            "country": "France",
+                            "institution": "Orange",
+                            "tags": ["Windows / Linux", "Red Hat 6 et 7 et 9", "Sécurité (contrôle d’accès, pare-feu, supervision…)", "Windows Server 2016 - Active Directory (multi-sites)", "Réseaux (protocoles, routage, virtualisation, Wi-Fi…)", "GitLab", "Shell", "JIRA", "Ansible", "Chef", "Git", "Méthodes agiles"],
+                            "workMode": "Télétravail Hybride 3/5"
+                        }
+                    }
+                },                
+                {
+                    "id": 10,
+                    "dateStart": {"year": 2023, "month": 5},
+                    "dateEnd": {"string": "now"},
+                    "img": "images/places/ebp_shine.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Développeur Full Stack Senior",
+                            "description": "Au sein de <strong>Shine by EBP</strong>, je participe à la conception, au développement et à l'évolution de solutions logicielles autour des enjeux de gestion et de facturation électronique.",
+                            "list": {
+                                "title": "Mes principales responsabilités :",
+                                "items": [
+                                    "<strong>Développement Back-End :</strong> conception et développement d'applications et de services avec PHP 8.3 et Symfony 7.2.",
+                                    "<strong>Développement Front-End :</strong> réalisation d'interfaces utilisateur modernes et dynamiques avec Angular et JavaScript.",
+                                    "<strong>Architecture logicielle :</strong> mise en œuvre des principes du DDD (Domain-Driven Design) et participation à la conception d'une architecture horizontale, modulaire et évolutive.",
+                                    "<strong>Base de données :</strong> conception, optimisation et gestion des données avec MariaDB.",
+                                    "<strong>Architecture événementielle et communication temps réel :</strong> mise en place de mécanismes de messagerie asynchrone avec RabbitMQ et de communication temps réel avec Mercure.",
+                                    "<strong>Intégration et déploiement continus :</strong> utilisation d'Azure DevOps pour la gestion des pipelines CI/CD et l'automatisation des processus de développement.",
+                                    "<strong>Gestion du code source :</strong> utilisation de Git pour le versionnement et le travail collaboratif.",
+                                    "<strong>Facturation électronique :</strong> contribution aux évolutions techniques et fonctionnelles liées aux enjeux de la facturation électronique."
+                                ]
+                            },
+                            "province": "Rambouillet",
+                            "country": "France",
+                            "institution": "Cegid EBP",
+                            "tags": ["PHP 8.3", "Symfony 7.2", "Angular", "JavaScript", "MariaDB", "DDD", "Architecture horizontale", "RabbitMQ", "Mercure", "Azure DevOps", "Git", "Facturation électronique", "Méthodes agiles"],
+                            "workMode": "Full Télétravail"
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

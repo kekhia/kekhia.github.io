@@ -1,0 +1,659 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleSkills",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "max_items_per_line": 2,
+                "transparent_item_icon_background": false,
+                "small_icons": false,
+                "chart": null
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-sitemap",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Architecture logicielle",
+                            "description": "Expérimenté dans la conception d'architectures logicielles robustes, modulaires et évolutives, en appliquant les principes SOLID, les bonnes pratiques de développement et les principes de séparation des responsabilités.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-server",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Développement Back-end",
+                            "description": "Maîtrise du développement back-end avec PHP et Symfony pour concevoir des applications web performantes, sécurisées, maintenables et adaptées aux besoins métiers.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-code",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Conception et développement d'API",
+                            "description": "Compétent dans la conception et le développement d'API REST, facilitant la communication entre les différents services et applications, avec une attention particulière portée à la performance et à la documentation.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-database",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Bases de données",
+                            "description": "Expérimenté dans la modélisation, la conception et l'optimisation des bases de données relationnelles, notamment avec MySQL et PostgreSQL.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-check-double",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Qualité et bonnes pratiques du code",
+                            "description": "Attaché à la qualité logicielle, à la lisibilité et à la maintenabilité du code, en appliquant les principes SOLID, les design patterns et les bonnes pratiques de programmation.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-vial",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Tests automatisés",
+                            "description": "Compétent dans la mise en place de tests unitaires et fonctionnels pour garantir la fiabilité des applications, prévenir les régressions et faciliter leur évolution.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 7,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-gears",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Intégration et déploiement continus (CI/CD)",
+                            "description": "Expérimenté dans la mise en place et la maintenance de pipelines CI/CD pour automatiser les processus de tests, d'intégration et de déploiement des applications.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 8,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-shield-halved",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Sécurité des applications",
+                            "description": "Sensibilisé aux enjeux de sécurité des applications web, notamment à la gestion des authentifications, des autorisations, à la protection des données et à la prévention des vulnérabilités.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 9,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-gauge-high",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Performance et optimisation",
+                            "description": "Capable d'analyser et d'optimiser les performances des applications web, en travaillant sur les requêtes SQL, la gestion du cache et l'efficacité du code.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 10,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-people-group",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Travail collaboratif et méthodologies agiles",
+                            "description": "Habitué à collaborer avec les équipes front-end, produit et design, à partager les bonnes pratiques techniques et à participer à l'amélioration continue des projets.",
+                            "level": null
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "component": "ArticleSkills",
+            "locales": {
+                "fr": {"title": "Stack Backend"}
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "max_items_per_line": 2,
+                "transparent_item_icon_background": true,
+                "small_icons": false,
+                "chart": null
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {"year": 2003, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-php",
+                    "fallbackFaIconColor": null,
+                    "percentage": 98,
+                    "locales": {
+                        "fr": {
+                            "title": "PHP",
+                            "description": "Expérimenté dans la création d'applications web dynamiques avec PHP, y compris la logique serveur et l'intégration de bases de données."
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": {"year": 2003, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-database",
+                    "fallbackFaIconColor": null,
+                    "percentage": 85,
+                    "locales": {
+                        "fr": {
+                            "title": "MySQL",
+                            "description": "Compétent dans la gestion de bases de données MySQL, y compris la conception de schémas et l'optimisation des requêtes."
+                        }
+                    }
+                },                
+                {
+                    "id": 3,
+                    "dateStart": {"year": 2014, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-symfony",
+                    "fallbackFaIconColor": null,
+                    "percentage": 90,
+                    "locales": {
+                        "fr": {
+                            "title": "Symfony",
+                            "description": "Expérimenté dans le développement d'applications avec Symfony, notamment Symfony 2, 3 et 6. Maîtrise de l'architecture applicative, de Doctrine, des migrations et de la structuration des projets."
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "dateStart": {"year": 2023, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-database",
+                    "fallbackFaIconColor": null,
+                    "percentage": 85,
+                    "locales": {
+                        "fr": {
+                            "title": "MariaDB",
+                            "description": "Expérimenté dans l'administration et l'exploitation de bases MariaDB, leur modélisation et leur optimisation dans des applications métiers."
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "dateStart": {"year": 2014, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-database",
+                    "fallbackFaIconColor": null,
+                    "percentage": 85,
+                    "locales": {
+                        "fr": {
+                            "title": "API REST / Web Services SOAP",
+                            "description": "Expérimenté dans la conception et le développement d'API REST et de Web Services SOAP pour assurer la communication entre applications et services."
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "component": "ArticleSkills",
+            "locales": {
+                "fr": {"title": "Stack Frontend"}
+            },
+            "settings": {
+                "order_items_by": "percentage",
+                "order_items_sort": "desc",
+                "max_items_per_line": 2,
+                "transparent_item_icon_background": true,
+                "small_icons": false,
+                "chart": null
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {"year": 2008, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-js",
+                    "fallbackFaIconColor": null,
+                    "percentage": 90,
+                    "locales": {
+                        "fr": {
+                            "title": "Javascript",
+                            "description": "Expérimenté dans le développement d'interfaces web dynamiques et interactives, avec JavaScript, jQuery et AJAX."
+                        }
+                    }
+                },
+                 {
+                    "id": 2,
+                    "dateStart": {"year": 2008, "month": 1},
+                    "dateEnd": {"year": 2018, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-js",
+                    "fallbackFaIconColor": null,
+                    "percentage": 90,
+                    "locales": {
+                        "fr": {
+                            "title": "jQuery",
+                            "description": "Maîtrise de la manipulation du DOM, des événements JavaScript et des interactions AJAX pour des applications web dynamiques."
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": {"year": 2018, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-html5",
+                    "fallbackFaIconColor": null,
+                    "percentage": 90,
+                    "locales": {
+                        "fr": {
+                            "title": "HTML 5",
+                            "description": "Maîtrise de la structuration des interfaces web et de l'intégration des éléments HTML."
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "dateStart": {"year": 2018, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-css3-alt",
+                    "fallbackFaIconColor": null,
+                    "percentage": 85,
+                    "locales": {
+                        "fr": {
+                            "title": "CSS 3",
+                            "description": "Compétent dans les techniques avancées CSS3 comme flexbox et animations."
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "dateStart": {"year": 2008, "month": 1},
+                    "dateEnd": {"year": 2018, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-arrows-rotate",
+                    "fallbackFaIconColor": null,
+                    "percentage": 90,
+                    "locales": {
+                        "fr": {
+                            "title": "AJAX",
+                            "description": "Expérimenté dans les échanges asynchrones entre interfaces utilisateur et serveurs pour améliorer l'expérience utilisateur."
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "dateStart": {"year": 2023, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-angular",
+                    "fallbackFaIconColor": null,
+                    "percentage": 70,
+                    "locales": {
+                        "fr": {
+                            "title": "Angular",
+                            "description": "Expérience dans le développement d'interfaces utilisateur avec Angular dans le cadre d'applications de gestion."
+                        }
+                    }
+                },
+                {
+                    "id": 7,
+                    "dateStart": {"year": 2018, "month": 0},
+                    "dateEnd": {"year": 2020, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-vuejs",
+                    "fallbackFaIconColor": null,
+                    "percentage": 70,
+                    "locales": {
+                        "fr": {
+                            "title": "Vue 3",
+                            "description": "Expérience dans le développement d'interfaces utilisateur avec VueJS dans le cadre d'applications de facturation."
+                        }
+                    }
+                },
+                {
+                    "id": 8,
+                    "dateStart": {"year": 2018, "month": 0},
+                    "dateEnd": {"year": 2020, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-node",
+                    "fallbackFaIconColor": null,
+                    "percentage": 70,
+                    "locales": {
+                        "fr": {
+                            "title": "NodeJS",
+                            "description": "Expérience dans le développement d'interfaces utilisateur avec VueJS dans le cadre d'applications de facturation."
+                        }
+                    }
+                }                
+            ]
+        }, 
+        {
+            "id": 4,
+            "component": "ArticleSkills",
+            "locales": {
+                "fr": {"title": "Stack DevOps & Infrastructure"}
+            },
+            "settings": {
+                "order_items_by": "percentage",
+                "order_items_sort": "desc",
+                "max_items_per_line": 2,
+                "transparent_item_icon_background": true,
+                "small_icons": false,
+                "chart": null
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {"year": 2020, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-docker",
+                    "fallbackFaIconColor": null,
+                    "percentage": 80,
+                    "locales": {
+                        "fr": {
+                            "title": "Docker",
+                            "description": "Expérience dans la conteneurisation d'applications et l'utilisation de Docker dans des environnements de développement."
+                        }
+                    }
+                },
+                 {
+                    "id": 2,
+                    "dateStart": {"year": 2018, "month": 0},
+                    "dateEnd": {"year": 2019, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-aws",
+                    "fallbackFaIconColor": null,
+                    "percentage": 75,
+                    "locales": {
+                        "fr": {
+                            "title": "AWS",
+                            "description": "Expérience dans la conteneurisation d'applications et l'utilisation de Docker dans des environnements de développement."
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": {"year": 1996, "month": 10},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-linux",
+                    "fallbackFaIconColor": null,
+                    "percentage": 85,
+                    "locales": {
+                        "fr": {
+                            "title": "Linux",
+                            "description": "Expérience des environnements Linux, notamment dans le cadre d'architectures LAMP et de l'administration de serveurs."
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "dateStart": {"year": 2016, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-github",
+                    "fallbackFaIconColor": null,
+                    "percentage": 90,
+                    "locales": {
+                        "fr": {
+                            "title": "Git / GitHub",
+                            "description": "Compétent dans les techniques avancées CSS3 comme flexbox et animations."
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "dateStart": {"year": 2023, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-code-branch",
+                    "fallbackFaIconColor": null,
+                    "percentage": 75,
+                    "locales": {
+                        "fr": {
+                            "title": "Azure DevOps / CI-CD",
+                            "description": "Expérience dans l'intégration continue et l'automatisation des processus de développement et de déploiement."
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "dateStart": {"year": 2021, "month": 1},
+                    "dateEnd": {"year": 2023, "month": 4},
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-gears",
+                    "fallbackFaIconColor": null,
+                    "percentage": 65,
+                    "locales": {
+                        "fr": {
+                            "title": "Ansible",
+                            "description": "Expérience dans l'automatisation de tâches d'administration système et la gestion de configurations."
+                        }
+                    }
+                }               
+            ]
+        },   
+        {
+            "id": 5,
+            "component": "ArticleSkills",
+            "locales": {
+                "fr": {"title": "Stack Langages & Scripting"}
+            },
+            "settings": {
+                "order_items_by": "percentage",
+                "order_items_sort": "desc",
+                "max_items_per_line": 2,
+                "transparent_item_icon_background": true,
+                "small_icons": false,
+                "chart": null
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {"year": 2021, "month": 1},
+                    "dateEnd": {"year": 2023, "month": 4},
+                    "img": null,
+                    "fallbackFaIcon": "fa-brands fa-python",
+                    "fallbackFaIconColor": null,
+                    "percentage": 70,
+                    "locales": {
+                        "fr": {
+                            "title": "Python",
+                            "description": "Expérience dans le développement de scripts d'automatisation, notamment pour la gestion des comptes utilisateurs Active Directory."
+                        }
+                    }
+                },
+                 {
+                    "id": 2,
+                    "dateStart": {"year": 2008, "month": 0},
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-terminal",
+                    "fallbackFaIconColor": null,
+                    "percentage": 85,
+                    "locales": {
+                        "fr": {
+                            "title": "Shell / Bash",
+                            "description": "Expérience dans l'automatisation des tâches système, la sauvegarde et la restauration de bases de données et de sites web."
+                        }
+                    }
+                }              
+            ]
+        },   
+        {
+            "id": 6,
+            "component": "ArticleSkills",
+            "locales": {
+                "fr": {"title": "Méthodologies & Architecture"}
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "max_items_per_line": 2,
+                "transparent_item_icon_background": true,
+                "small_icons": false,
+                "chart": null
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {"year": 2014, "month": 1},
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-list-check",
+                    "fallbackFaIconColor": null,
+                    "percentage": 90,
+                    "locales": {
+                        "fr": {
+                            "title": "Agile Scrum / Kanban",
+                            "description": "Expérience du travail en équipe selon les méthodes Agile, Scrum et Kanban, avec une certification Chef de projet Méthodes Agiles."
+                        }
+                    }
+                },
+                 {
+                    "id": 2,
+                    "dateStart": {"year": 2011, "month": 0},
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-database",
+                    "fallbackFaIconColor": null,
+                    "percentage": 95,
+                    "locales": {
+                        "fr": {
+                            "title": "Conception de bases de données",
+                            "description": "Expérience du travail en équipe selon les méthodes Agile, Scrum et Kanban, avec une certification Chef de projet Méthodes Agiles."
+                        }
+                    }
+                } ,
+                {
+                    "id": 3,
+                    "dateStart": {"year": 2011, "month": 0},
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-sitemap",
+                    "fallbackFaIconColor": null,
+                    "percentage": 90,
+                    "locales": {
+                        "fr": {
+                            "title": "Architecture logicielle",
+                            "description": "Expérience dans la conception d'architectures applicatives, la structuration de projets et la réalisation d'applications métiers complexes."
+                        }
+                    }
+                }              
+            ]
+        },  
+        {
+            "id": 7,
+            "component": "ArticleSkills",
+            "locales": {
+                "fr": {"title": "Langues"}
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "max_items_per_line": 1,
+                "small_icons": true,
+                "transparent_item_icon_background": true,
+                "chart": null
+            },
+            "items": [               
+                {
+                    "id": 1,
+                    "dateStart": null,
+                    "img": "images/flags/fr.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Français",
+                            "description": "Bilingue français, avec une excellente maîtrise de la communication orale et écrite, notamment dans un contexte professionnel et technique.",
+                            "level": "Bilingue"
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": null,
+                    "img": "images/flags/syria.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Arabe",
+                            "description": "Langue maternelle, avec une excellente maîtrise de la communication orale et écrite.",
+                            "level": "Maternelle"
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": null,
+                    "img": "images/flags/en-us.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "fr": {
+                            "title": "Anglais",
+                            "description": "Compétence intermédiaire en anglias.",
+                            "level": "Intermédiaire"
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

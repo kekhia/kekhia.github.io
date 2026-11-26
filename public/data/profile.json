@@ -1,0 +1,53 @@
+{
+    "name": "Walid KEKHIA",
+    "profilePictureUrl": "images/pictures/profile.png",
+    "locales": {
+        "fr": {
+            "name": "Walid KEKHIA",
+            "credits": "",
+            "role": "Ingénieur d'études et développement"
+        }
+    },
+    "contactOptions": [        
+        {
+            "id": "email",
+            "value": "kekhia@gmail.com",
+            "valueShort": "kekhia@gmail.com",
+            "faIcon": "fa-regular fa-envelope",
+            "href": "mailto:kekhia@gmail.com",
+            "copy": true
+        },
+        {
+            "id": "github",
+            "value": "@walid.kekhia.official",
+            "valueShort": "@walid.kekhia.official",
+            "faIcon": "fa-brands fa-github",
+            "href": "https://kekhia.github.io",
+            "copy": false
+        },
+        {
+            "id": "firebase",
+            "value": "@walid.kekhia.official",
+            "valueShort": "@walid.kekhia.official",
+            "faIcon": "fa-solid fa-fire",
+            "href": "https://walid-kekhia.web.app/",
+            "copy": false
+        },
+        {
+            "id": "linkedin",
+            "value": "@walid.kekhia.official",
+            "valueShort": "@walid.kekhia.official",
+            "faIcon": "fa-brands fa-linkedin",
+            "href": "https://www.linkedin.com/in/kekhia/",
+            "copy": false
+        },
+        {
+            "id": "download_resume",
+            "value": "",
+            "valueShort": "",
+            "faIcon": "fa-solid fa-file-pdf",
+            "href": "/pdf/Walid_KEKHIA_01.pdf",
+            "copy": false
+        }
+    ]
+}

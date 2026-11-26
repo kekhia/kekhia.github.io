@@ -1,0 +1,94 @@
+{
+    "sections": [
+        {
+            "id": "about",
+            "categoryId": "home",
+            "jsonPath": "/sections/cover.json",
+            "faIcon": "fa-solid fa-address-card",
+            "type": "centered",
+            "locales": {
+                "fr": {
+                    "title": "Bienvenue sur *mon CV!*",
+                    "title_short": "Bienvenue !",
+                    "description": null,
+                    "nav_label": "À propos"
+                }
+            }
+        },
+        {
+            "id": "education",
+            "categoryId": "background",
+            "jsonPath": "/sections/education.json",
+            "faIcon": "fa-solid fa-graduation-cap",
+            "type": "column",
+            "locales": {
+                "fr": {
+                    "title": "Parcours *Éducatif*",
+                    "title_short": null,
+                    "description": "Un aperçu de mon parcours académique et de mes réalisations.",
+                    "nav_label": "Éducation"
+                }
+            }
+        },
+        {
+            "id": "skills",
+            "categoryId": "showcase",
+            "jsonPath": "/sections/skills.json",
+            "faIcon": "fa-solid fa-tools",
+            "type": "column",
+            "locales": {
+                "fr": {
+                    "title": "Ensemble de *Compétences*",
+                    "title_short": null,
+                    "description": "Exploration des différentes compétences techniques et professionnelles que j'ai acquises au fil de mes expériences en développement back-end et en conception d'applications web :",
+                    "nav_label": "Compétences"
+                }
+            }
+        },
+        {
+            "id": "experience",
+            "categoryId": "background",
+            "jsonPath": "/sections/experience.json",
+            "faIcon": "fa-solid fa-briefcase",
+            "type": "column",
+            "locales": {
+                "fr": {
+                    "title": "Expérience *Professionnelle*",
+                    "title_short": null,
+                    "description": "Un aperçu de mon expérience professionnelle et de mon parcours de carrière.",
+                    "nav_label": "Expérience"
+                }
+            }
+        },
+        {
+            "id": "hobbies",
+            "categoryId": "more",
+            "jsonPath": "/sections/hobbies.json",
+            "faIcon": "fa-solid fa-heart",
+            "type": "column",
+            "locales": {
+                "fr": {
+                    "title": "*Loisirs* et Intérêts",
+                    "title_short": null,
+                    "description": "C'est à peu près ainsi que je passe mon temps libre:",
+                    "nav_label": "Loisirs"
+                }
+            }
+        },
+        {
+            "id": "contact",
+            "categoryId": "more",
+            "jsonPath": "/sections/contact.json",
+            "faIcon": "fa-solid fa-pen-to-square",
+            "type": "column",
+            "locales": {
+                "fr": {
+                    "title": "*Contactez*-moi",
+                    "title_short": null,
+                    "description": "N'hésitez pas à me contacter chaque fois que vous en avez besoin!",
+                    "nav_label": "Contact"
+                }
+            }
+        }
+    ]
+}
